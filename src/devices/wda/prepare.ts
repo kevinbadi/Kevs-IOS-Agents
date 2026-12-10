@@ -89,7 +89,7 @@ for (const udid of targets) {
         '-project', projectPath,
         '-scheme', 'WebDriverAgentRunner',
         '-destination', `id=${udid}`,
-        `IPHONEOS_DEPLOYMENT_TARGET=${process.env.IOS_PLATFORM_VERSION ?? '16.7'}`,
+        `IPHONEOS_DEPLOYMENT_TARGET=${process.env.WDA_DEPLOYMENT_TARGET ?? process.env.IOS_PLATFORM_VERSION ?? '16.7'}`,
         `DEVELOPMENT_TEAM=${teamId}`,
         `PRODUCT_BUNDLE_IDENTIFIER=${bundleId}`,
         `CODE_SIGN_IDENTITY=${process.env.XCODE_SIGNING_ID ?? 'Apple Development'}`,
