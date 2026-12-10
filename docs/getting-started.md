@@ -75,6 +75,7 @@ Fill in at least:
 | Key | What it is |
 | --- | --- |
 | `IOS_PLATFORM_VERSION` | e.g. `17.5` — must match the device |
+| `WDA_DEPLOYMENT_TARGET` | Optional. Minimum iOS the WDA binary targets; defaults to `IOS_PLATFORM_VERSION`. Set it when the device's iOS is newer than the installed Xcode's SDK supports |
 | `XCODE_ORG_ID` | Apple Development **Team ID** (Xcode → Settings → Accounts) |
 | `WDA_BUNDLE_ID` | A bundle id you control, e.g. `com.yourorg.WebDriverAgentRunner` |
 | `DATABASE_URL` | `postgresql://phone_farm:PASSWORD@127.0.0.1:5432/phone_farm` |
